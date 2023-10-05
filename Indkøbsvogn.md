@@ -1,0 +1,1 @@
+Jeg har lavet en indkøbsvogn som automatisk tæller antal produkter og lægger automatisk summen sammen.
